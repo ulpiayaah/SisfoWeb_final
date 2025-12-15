@@ -1,0 +1,49 @@
+<h2 class="mt-2 mb-4 text-primary"><i class="fas fa-file-circle-plus me-2"></i> Formulir Pencatatan Surat Baru</h2>
+
+<div class="card shadow p-4">
+    <form id="formTambahSurat">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label for="tipe_surat" class="form-label">Tipe Surat</label>
+                <select id="tipe_surat" name="tipe_surat" class="form-select" required>
+                    <option value="">Pilih Tipe Surat...</option>
+                    <option value="masuk">Surat Masuk</option>
+                    <option value="keluar">Surat Keluar</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label for="nomor_surat" class="form-label">Nomor Surat</label>
+                <input type="text" id="nomor_surat" name="nomor_surat" class="form-control" placeholder="Cth: SK/001/TU/XII/2025" required>
+            </div>
+
+            <div class="col-md-6">
+                <label for="tanggal_surat" class="form-label">Tanggal Surat Dibuat</label>
+                <input type="date" id="tanggal_surat" name="tanggal_surat" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label for="tanggal_terima" class="form-label">Tanggal Terima/Kirim</label>
+                <input type="date" id="tanggal_terima" name="tanggal_terima" class="form-control" required>
+            </div>
+
+            <div class="col-12">
+                <label for="perihal" class="form-label">Perihal/Subjek</label>
+                <input type="text" id="perihal" name="perihal" class="form-control" placeholder="Contoh: Undangan Rapat Komite Sekolah" required>
+            </div>
+
+            <div class="col-12">
+                <label for="pengirim_penerima" class="form-label">Pengirim (Jika Masuk) / Penerima (Jika Keluar)</label>
+                <input type="text" id="pengirim_penerima" name="pengirim_penerima" class="form-control" placeholder="Contoh: Dinas Pendidikan / Wali Murid" required>
+            </div>
+            
+            <div class="col-12">
+                <label for="isi_ringkas" class="form-label">Ringkasan Isi Surat</label>
+                <textarea id="isi_ringkas" name="isi_ringkas" class="form-control" rows="3" placeholder="Contoh: Sekolah diundang untuk menghadiri rapat sosialisasi..."></textarea>
+            </div>
+            
+            <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-success"><i class="fas fa-save me-2"></i> Simpan Data Surat</button>
+                <button type="reset" class="btn btn-outline-secondary">Reset</button>
+            </div>
+        </div>
+    </form>
+</div>
